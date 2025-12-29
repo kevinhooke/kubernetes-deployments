@@ -1,4 +1,5 @@
-# create file in localtion: /var/lib/rancher/k3s/server/manifests/traefik-enable-dashboard.yaml
+# To enable the Traefik Dashboard on k3s, create file with following content
+# on controller node: /var/lib/rancher/k3s/server/manifests/traefik-enable-dashboard.yaml
 apiVersion: helm.cattle.io/v1
 kind: HelmChartConfig
 metadata:
